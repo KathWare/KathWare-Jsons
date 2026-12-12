@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.03",
+  "version": "2026.12.12",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -1965,7 +1965,7 @@
       "contenido": [
         {
           "tipo": "parrafo",
-          "html": "Asistente personal de inteligencia artificial con el que podés interactuar desde WhatsApp para consultar información, trabajar con documentos y realizar distintas tareas."
+          "html": "Asistente personal de inteligencia artificial para consultar información, trabajar con documentos y realizar tareas. Tiene aplicación propia para Android y permite interactuar mediante distintos canales de mensajería. La app de iPhone está en despliegue limitado a un grupo de acceso anticipado; todavía no tiene descarga pública general."
         },
         {
           "tipo": "parrafo",
@@ -1974,12 +1974,43 @@
         {
           "tipo": "parrafo",
           "html": "Si vas a trabajar con documentos privados u obras inéditas, revisá las opciones de privacidad y desactivá el uso de tus contenidos para entrenamiento. Si querés comercializar los audios generados, consultá previamente las condiciones de uso y las licencias de las voces."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "La estoy probando. Por ahora su interfaz está en inglés. Podés consultar la disponibilidad de iPhone desde el enlace oficial; no encontré una descarga nativa verificada para Windows, macOS o Linux. El acceso web sirve para gestionar la cuenta y las conexiones."
         }
       ],
       "enlaces": [
         {
           "texto": "Visitar el sitio oficial de Instinct",
           "url": "https://instinct.com/",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Obtener Instinct para Android en Google Play",
+          "url": "https://play.google.com/store/apps/details?id=co.instinct.mobile",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Consultar el acceso anticipado de Instinct para iPhone",
+          "url": "https://app.instinct.com/ios",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Acceder a la cuenta de Instinct desde la web",
+          "url": "https://app.instinct.com/",
           "externo": true,
           "rel": [
             "noopener",
