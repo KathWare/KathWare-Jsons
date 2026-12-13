@@ -1,11 +1,18 @@
 ## 📌 Historial de Versiones  
 
-📅 **Última actualización:** 2026-12-01  
+📅 **Última actualización:** 2026-12-13  
 ✍️ **Autor:** Katherine Vargas [(KathWare)](https://kathware.com.ar)  
 
 
 ---
 
+### Catálogo de apps 2026.12.13 — 13/12/2026
+
+- Los nueve plugins de WordPress indican su plataforma en el título para identificarse al aparecer solos en «App del día».
+- Phonon for NVDA ya identificaba su plataforma. Instinct conserva los enlaces a Google Play y al acceso anticipado oficial para iPhone.
+- No cambian identificadores, categorías, enlaces ni orden de las fichas.
+
+---
 ### Catálogo de apps 2026.12.01.1 — 01/12/2026
 
 - Incorporada Google Lookout — Visión asistida en «Descripciones que te simplifican la vida», con enlaces oficiales a Google Play y la ayuda de Google.

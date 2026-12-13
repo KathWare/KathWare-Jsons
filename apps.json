@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.12",
+  "version": "2026.12.13",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -2388,7 +2388,7 @@
     },
     {
       "id": "wpcode-lite",
-      "nombre": "WPCode Lite",
+      "nombre": "WPCode Lite para WordPress",
       "categoria": "wordpress",
       "orden": 55,
       "contenido": [
@@ -2418,7 +2418,7 @@
     },
     {
       "id": "relevanssi",
-      "nombre": "Relevanssi",
+      "nombre": "Relevanssi para WordPress",
       "categoria": "wordpress",
       "orden": 56,
       "contenido": [
@@ -2442,7 +2442,7 @@
     },
     {
       "id": "redirection",
-      "nombre": "Redirection",
+      "nombre": "Redirection para WordPress",
       "categoria": "wordpress",
       "orden": 57,
       "contenido": [
@@ -2466,7 +2466,7 @@
     },
     {
       "id": "post-type-switcher",
-      "nombre": "Post Type Switcher",
+      "nombre": "Post Type Switcher para WordPress",
       "categoria": "wordpress",
       "orden": 58,
       "contenido": [
@@ -2490,7 +2490,7 @@
     },
     {
       "id": "super-progressive-web-apps",
-      "nombre": "Super Progressive Web Apps",
+      "nombre": "Super Progressive Web Apps para WordPress",
       "categoria": "wordpress",
       "orden": 59,
       "contenido": [
@@ -2520,7 +2520,7 @@
     },
     {
       "id": "wp-armour",
-      "nombre": "WP Armour — Honeypot Anti Spam",
+      "nombre": "WP Armour — Honeypot Anti Spam para WordPress",
       "categoria": "wordpress",
       "orden": 60,
       "contenido": [
@@ -2548,7 +2548,7 @@
     },
     {
       "id": "all-in-one-wp-migration",
-      "nombre": "All-in-One WP Migration and Backup",
+      "nombre": "All-in-One WP Migration and Backup para WordPress",
       "categoria": "wordpress",
       "orden": 61,
       "contenido": [
@@ -2572,7 +2572,7 @@
     },
     {
       "id": "wp-mail-smtp",
-      "nombre": "WP Mail SMTP",
+      "nombre": "WP Mail SMTP para WordPress",
       "categoria": "wordpress",
       "orden": 62,
       "contenido": [
@@ -2596,7 +2596,7 @@
     },
     {
       "id": "activitypub",
-      "nombre": "ActivityPub",
+      "nombre": "ActivityPub para WordPress",
       "categoria": "wordpress",
       "orden": 63,
       "contenido": [

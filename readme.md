@@ -4,7 +4,7 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 
 **Este repositorio es un almacén de datos**, no un plugin de WordPress. Los lectores y componentes de presentación siguen siendo responsabilidad del sitio; subir un JSON no modifica automáticamente la página pública.
 
-**Catálogo de aplicaciones:** versión `2026.12.01.1`, actualizado el 01/12/2026.
+**Catálogo de aplicaciones:** versión `2026.12.13`, actualizado el 13/12/2026.
 
 ## Archivos actuales
 
