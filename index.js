@@ -2,7 +2,7 @@ const Alexa = require('ask-sdk-core');
 const https = require('https');
 
 // URL del JSON en jsDelivr
-const JSON_URL = "https://cdn.jsdelivr.net/gh/dragonmoon1522/Pastillas-Inspiradoras/frases.json";
+const JSON_URL = "https://cdn.jsdelivr.net/gh/KathWare/KathWare-Jsons/frases.json";
 
 // Función para obtener una frase aleatoria del JSON
 function getFraseAleatoria() {

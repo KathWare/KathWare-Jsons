@@ -37,7 +37,7 @@ Consultar [`version.json`](./version.json). Cada recurso tiene su versión y fec
 Ejemplo de consulta (sin asumir que ya exista un lector de catálogos instalado en WordPress):
 
 ```js
-const raiz = "https://raw.githubusercontent.com/dragonmoon1522/KathWare-Jsons/main/";
+const raiz = "https://raw.githubusercontent.com/KathWare/KathWare-Jsons/main/";
 const manifiesto = await fetch(raiz + "version.json").then(r => {
   if (!r.ok) throw new Error("No se pudo cargar el manifiesto");
   return r.json();
