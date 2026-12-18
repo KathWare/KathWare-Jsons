@@ -1,0 +1,17 @@
+name: Site Core PHP checks
+on:
+  push:
+    paths:
+      - 'wordpress/site-core/**'
+      - 'wordpress/tests/**'
+      - '.github/workflows/site-core-checks.yml'
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: find wordpress/site-core -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - run: php wordpress/tests/site-core.php

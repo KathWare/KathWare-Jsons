@@ -2,7 +2,7 @@
 
 Datos públicos utilizados por las herramientas, catálogos y páginas de [KathWare](https://kathware.com.ar/).
 
-**Este repositorio es un almacén de datos**, no un plugin de WordPress. Los lectores y componentes de presentación siguen siendo responsabilidad del sitio; subir un JSON no modifica automáticamente la página pública.
+**Los JSON de la raíz son datos públicos.** El plugin de uso propio [KathWare Site Core](wordpress/site-core/README.md) se desarrolla aparte en `wordpress/site-core/`, con código público y versionado. Subir un JSON no modifica automáticamente la página pública; instalar o actualizar el plugin es un paso independiente.
 
 **Catálogo de aplicaciones:** versión `2026.12.13`, actualizado el 13/12/2026.
 
