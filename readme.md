@@ -6,6 +6,13 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 
 **Catálogo de aplicaciones:** versión `2026.12.13`, actualizado el 13/12/2026.
 
+## Organización
+
+- Los cinco recursos públicos `apps.json`, `anuncios.json`, `colaboraciones.json`, `frases.json` y `version.json` mantienen sus rutas de raíz: forman parte del contrato que consume el sitio.
+- [Site Core](wordpress/site-core/README.md): código del plugin específico de KathWare. [Pruebas](wordpress/tests/site-core.php); aún no es un paquete instalable.
+- [Archivo de la skill de Alexa retirada](archive/skill-alexa/README.md). Su política histórica sigue en [la ruta antigua](Politica%20de%20Privacidad.md) para no romper enlaces externos.
+- [Historial](version.md) · [licencia](LICENSE.md).
+
 ## Archivos actuales
 
 | Archivo | Datos | Estructura |
@@ -58,7 +65,7 @@ Cuando el sistema de caché y los renderizadores estén listos, las páginas y l
 
 ## Antecedentes
 
-Este repositorio nació como el proyecto de la antigua skill de Alexa «Pastillas Inspiradoras», que ya fue retirada. Se conservan algunos archivos de esa etapa por motivos históricos, **pero la skill no se mantiene ni forma parte de las funcionalidades actuales de KathWare**.
+Este repositorio nació como el proyecto de la antigua skill de Alexa «Pastillas Inspiradoras», que ya fue retirada. Los archivos de esa etapa se conservan en [archive/skill-alexa](archive/skill-alexa/README.md), **pero la skill no se mantiene ni forma parte de las funcionalidades actuales de KathWare**.
 
 ## Licencias
 
