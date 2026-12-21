@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.13",
+  "version": "2026.12.21",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -2367,7 +2367,7 @@
         },
         {
           "texto": "Obtener Ava en Google Play",
-          "url": "https://play.google.com/store/apps/details?id=com.AVA.AVA",
+          "url": "https://play.google.com/store/apps/details?id=me.ava.android",
           "externo": true,
           "rel": [
             "noopener",
@@ -2977,7 +2977,7 @@
         },
         {
           "tipo": "parrafo",
-          "html": "Requiere NVDA de 64 bits, versión 2026.2 o posterior, Windows 10 o posterior y un procesador compatible con AVX2. También permite importar voces compatibles. Consultá la documentación del proyecto para la instalación, los ajustes y las opciones de descarga."
+          "html": "Requiere NVDA de 64 bits, Windows 10 o posterior y un procesador compatible con AVX2. Puede usar la GPU mediante Vulkan o trabajar con la CPU. También permite importar voces compatibles. En LibreOffice Writer y en el visor de publicaciones de Fedra podés activar una opción experimental para que la lectura continua sea más fluida. Viene desactivada de forma predeterminada. Consultá la documentación del proyecto para verificar la versión mínima de NVDA y las opciones de descarga."
         }
       ],
       "enlaces": [
