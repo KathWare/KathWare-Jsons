@@ -1,4 +1,5 @@
 <?php
+// KWComment MODULO: Comprueba con datos sintéticos la validación de los catálogos JSON.
 define('ABSPATH', __DIR__);
 function add_action($name,$callback) {}
 require __DIR__.'/../site-core/includes/catalogs.php';

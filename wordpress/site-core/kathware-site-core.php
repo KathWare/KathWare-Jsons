@@ -9,7 +9,7 @@
  */
 defined('ABSPATH') || exit;
 
-// Migración incremental: no registrar los mismos shortcodes dos veces.
+// KWComment Migración incremental: no registrar los mismos shortcodes dos veces.
 require_once __DIR__ . '/includes/catalogs.php';
 add_action('init', static function () {
     $catalogs = [

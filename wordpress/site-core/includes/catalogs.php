@@ -1,5 +1,5 @@
 <?php
-/** Módulo de catálogos KathWare — adaptación del núcleo JSON existente. */
+/** KWComment Módulo de catálogos KathWare — adaptación del núcleo JSON existente. */
 defined('ABSPATH') || exit;
 if (!function_exists('kwj_get')) {
     function kwj_fetch($file) {
@@ -161,8 +161,8 @@ if (!function_exists('kwj_get')) {
         $html='<article'.$id.' class="kw-promocion" data-kw-type="'.
             esc_attr($item['tipo']??'colaboracion').'" data-kw-label="'.
             esc_attr($item['etiqueta']??'').'">';
-        // En anuncios el primer bloque ya es el rótulo; en colaboraciones
-        // el JSON guarda el rótulo solo en "etiqueta".
+        // KWComment En anuncios el primer bloque ya es el rótulo; en colaboraciones
+        // KWComment el JSON guarda el rótulo solo en "etiqueta".
         if ($type==='anuncios') {
             $label=kwj_blocks(array_slice($item['contenido']??[],0,1),true);
             $rest=kwj_blocks(array_slice($item['contenido']??[],1),false);
@@ -171,7 +171,7 @@ if (!function_exists('kwj_get')) {
                 esc_html($item['etiqueta']??'Colaboración').'</strong></p>';
             $rest=kwj_blocks($item['contenido']??[],false);
         }
-        // Marcar aviso afiliado incluso si es un bloque posterior.
+        // KWComment Marcar aviso afiliado incluso si es un bloque posterior.
         $rest=preg_replace('/<p>(<small>.*?<\/small>)<\/p>/s','<p class="kw-promocion-aviso">$1</p>',$rest);
         $title=esc_html($item['titulo']??'');
         if (!empty($item['titulo_url'])) {

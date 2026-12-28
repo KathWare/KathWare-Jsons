@@ -1,3 +1,4 @@
+# KWComment MODULO: Flujo de GitHub Actions que comprueba la sintaxis, catálogos y pruebas de Site Core.
 name: Site Core PHP checks
 on:
   push:
