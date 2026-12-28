@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.21",
+  "version": "2026.12.28",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -2735,6 +2735,10 @@
         {
           "tipo": "parrafo",
           "html": "Extensión para navegadores que lee subtítulos en tiempo real y los hace accesibles mediante voz o lector de pantalla. Está pensada para películas, series y otros contenidos donde los subtítulos aparecen visualmente, pero nadie te los lee."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "La versión estable 3.0.0 está disponible tanto en Chrome Web Store como en Microsoft Edge Add-ons. Activá los subtítulos en la plataforma de video para que la extensión pueda leerlos; no genera ni traduce subtítulos."
         }
       ],
       "enlaces": [
@@ -2747,6 +2751,15 @@
         {
           "texto": "Obtener KathWare SubtitleReader en Chrome Web Store",
           "url": "https://chromewebstore.google.com/detail/mbdjoamfljkbajlppfpahibnfjdiecbe",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Obtener KathWare SubtitleReader en Microsoft Edge Add-ons",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/jhehdhlbbdeohhnkoalbiblnldjkoacd",
           "externo": true,
           "rel": [
             "noopener",
@@ -3030,6 +3043,62 @@
             "noopener",
             "noreferrer"
           ]
+        }
+      ],
+      "activa": true
+    },
+    {
+      "id": "kathware-workspace",
+      "nombre": "KathWare WorkSpace",
+      "categoria": "mi-codigo",
+      "orden": 75,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "html": "Aplicación accesible y multiplataforma en desarrollo para gestionar notas, tareas, recordatorios, eventos, finanzas, medicación, recetas y cualquier otra información que quieras organizar. Creá tus propias secciones, campos y clasificaciones; duplicá o mové registros y configurá reglas reutilizables."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Integra un motor SQL para desarrollo y una IA opcional que puede proponer la creación, modificación o eliminación de registros. Los cambios se revisan y confirman antes de aplicarlos. Los datos se guardan localmente y se pueden sincronizar mediante copias JSON, Dropbox o ambos."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Actualmente hay versiones de prueba para navegador (HTML autónomo), Android (APK) y Windows (EXE/MSI). La versión de iPhone/iPad todavía está en preparación. Los instaladores de Windows de la candidata actual no cuentan con firma Authenticode; pueden mostrar una advertencia de Windows. Consultá las notas de cada versión y los requisitos antes de instalar."
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Conocer KathWare WorkSpace en GitHub",
+          "url": "https://github.com/KathWare/WorkSpace",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Descargar versiones de prueba de WorkSpace para navegador, Android y Windows",
+          "url": "https://github.com/KathWare/WorkSpace/releases",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Consultar el manual de uso de WorkSpace",
+          "url": "https://github.com/KathWare/WorkSpace/blob/main/docs/Manual.md",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Conocer las novedades y cómo apoyar el proyecto",
+          "url": "/secciones/#novedades",
+          "externo": false,
+          "rel": []
         }
       ],
       "activa": true

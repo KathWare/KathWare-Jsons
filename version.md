@@ -1,8 +1,16 @@
 ## 📌 Historial de Versiones  
 
-📅 **Última actualización:** 2026-12-13  
+📅 **Última actualización:** 2026-12-28  
 ✍️ **Autor:** Katherine Vargas [(KathWare)](https://kathware.com.ar)  
 
+
+---
+
+### Catálogo de apps 2026.12.28 — 28/12/2026
+
+- Incorporada KathWare WorkSpace en «Mi propio código», con IA opcional, motor SQL, gestión de registros y enlaces a las versiones de prueba de navegador, Android y Windows. iOS sigue en preparación.
+- Actualizada la ficha existente de KathWare SubtitleReader 3.0.0 con el enlace oficial a Microsoft Edge Add-ons; se conservan Chrome Web Store, página oficial y GitHub.
+- Catálogo con 75 aplicaciones en 11 categorías. Sincronizados `apps.json`, `version.json` y el inventario del README. No se modifican los otros recursos públicos.
 
 ---
 
