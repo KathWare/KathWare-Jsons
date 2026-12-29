@@ -6,6 +6,8 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 
 **Catálogo de aplicaciones:** versión `2026.12.28`, actualizado el 28/12/2026.
 
+**Frases:** versión `1.3.4`, actualizada el 29/12/2026. [Historial y fuentes de incorporaciones](version.md#frases-134--29122026).
+
 ## Organización
 
 - Los cinco recursos públicos `apps.json`, `anuncios.json`, `colaboraciones.json`, `frases.json` y `version.json` mantienen sus rutas de raíz: forman parte del contrato que consume el sitio.
@@ -17,7 +19,7 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 
 | Archivo | Datos | Estructura |
 | --- | --- | --- |
-| [`frases.json`](./frases.json) | 114 frases de KathWare Dice | Arreglo de objetos `{ "texto", "autor" }` |
+| [`frases.json`](./frases.json) | 169 frases de KathWare Dice | Arreglo de objetos `{ "texto", "autor" }` |
 | [`apps.json`](./apps.json) | 75 aplicaciones en 11 categorías | `categorias`, `aplicaciones` |
 | [`anuncios.json`](./anuncios.json) | 15 fichas de servicios, emprendimientos y recomendaciones | `categorias`, `anuncios` |
 | [`colaboraciones.json`](./colaboraciones.json) | 6 formas de apoyar el sitio | `categorias`, `colaboraciones`, `contacto` |
@@ -61,7 +63,7 @@ Cuando el sistema de caché y los renderizadores estén listos, las páginas y l
 
 ## Compatibilidad con KathWare Dice
 
-`frases.json` conserva su esquema original: un arreglo de `{ "texto", "autor" }`. No se requiere modificar las frases para incorporar los nuevos catálogos.
+`frases.json` conserva su esquema original: un arreglo de `{ "texto", "autor" }`. No se requiere modificar las frases para incorporar los nuevos catálogos. Las citas propias, los personajes de ficción, las reflexiones del diálogo con IA y las síntesis filosóficas se diferencian mediante `autor`, sin añadir propiedades. Las fuentes de las incorporaciones se documentan en `version.md`.
 
 ## Antecedentes
 
