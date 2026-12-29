@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.28",
+  "version": "2026.12.29",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -3063,10 +3063,19 @@
         },
         {
           "tipo": "parrafo",
-          "html": "Actualmente hay versiones de prueba para navegador (HTML autónomo), Android (APK) y Windows (EXE/MSI). La versión de iPhone/iPad todavía está en preparación. Los instaladores de Windows de la candidata actual no cuentan con firma Authenticode; pueden mostrar una advertencia de Windows. Consultá las notas de cada versión y los requisitos antes de instalar."
+          "html": "Disponible para navegador (HTML autónomo), Android (APK) y Windows (EXE/MSI). Podés probarla sin instalar nada, sin cuenta y con datos de ejemplo en la demo web. La versión de iPhone/iPad todavía está en preparación. Los instaladores de Windows pueden mostrar una advertencia si no cuentan con firma Authenticode; consultá las notas y requisitos antes de instalar."
         }
       ],
       "enlaces": [
+        {
+          "texto": "Probar WorkSpace en el navegador (demo con datos de ejemplo)",
+          "url": "https://kathware.github.io/WorkSpace/",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
         {
           "texto": "Conocer KathWare WorkSpace en GitHub",
           "url": "https://github.com/KathWare/WorkSpace",
@@ -3077,7 +3086,7 @@
           ]
         },
         {
-          "texto": "Descargar versiones de prueba de WorkSpace para navegador, Android y Windows",
+          "texto": "Descargar WorkSpace para navegador, Android y Windows",
           "url": "https://github.com/KathWare/WorkSpace/releases",
           "externo": true,
           "rel": [

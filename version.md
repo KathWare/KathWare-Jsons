@@ -6,6 +6,10 @@
 
 ---
 
+### Catálogo de aplicaciones 2026.12.29 — 29/12/2026
+
+- La ficha de WorkSpace incorpora la demo web con datos de ejemplo, actualiza la disponibilidad de las descargas y conserva la salvedad de firma de Windows. No se agregan fichas ni se registran versiones individuales de la app.
+
 ### Frases 1.3.4 — 29/12/2026
 
 - Ampliado `frases.json` de 114 a 169 registros: 55 incorporaciones; permanecen las 114 entradas anteriores, en su orden original.
