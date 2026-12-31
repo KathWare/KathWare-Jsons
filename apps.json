@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.29",
+  "version": "2026.12.31",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -700,7 +700,11 @@
         },
         {
           "tipo": "parrafo",
-          "html": "Una de esas continuaciones es la de catilina2, desarrollada por Sergio B. Italy, con ramas modernas y clásicas; también existen otros forks activos. No todos los APK ni todos los repositorios representan la misma variante. La APK que comparto aquí es la que estoy distribuyendo para las pruebas, y no debe confundirse automáticamente con el último lanzamiento de cualquiera de las ramas."
+          "html": "Una de esas continuaciones es la de catilina2, desarrollada por Sergio B. Italy, con ramas modernas y clásicas; también existen otros forks activos. No todos los APK ni todos los repositorios representan la misma variante. La APK de SoftBraille Keyboard que ya comparto en Dropbox es una copia para pruebas y no debe confundirse automáticamente con el último lanzamiento de cualquiera de las ramas. La variante de Glowing-Radiant se ofrece por separado en sus releases originales; todavía estoy probando ambas y no se recomienda intercambiar sus APK sin comprobar la compatibilidad y conservar la configuración."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "La continuación de Glowing-Radiant permite buscar actualizaciones desde la aplicación y confirmar su instalación desde Android, elegir el volumen multimedia para la voz del teclado y recibir avisos de calibración mediante sonidos, vibración y voz. Solicita permisos de internet e instalación para el actualizador, que puede desactivarse. Consultá las notas de cada release para conocer sus cambios y requisitos."
         },
         {
           "tipo": "parrafo",
@@ -709,7 +713,7 @@
       ],
       "enlaces": [
         {
-          "texto": "Descargar SoftBraille Keyboard para Android (APK compartida en KathWare)",
+          "texto": "Descargar la copia para pruebas de SoftBraille Keyboard (Dropbox de KathWare)",
           "url": "https://www.dropbox.com/scl/fi/uxgjds868hm3e4c6tafyu/Soft-Braille-Keyboard.apk?rlkey=yqhojddsilxr6bwq2ltawj336&dl=1",
           "externo": true,
           "rel": [
@@ -763,8 +767,26 @@
           ]
         },
         {
-          "texto": "Ver la continuación de Glowing-Radiant",
+          "texto": "Ver releases originales de Glowing-Radiant (APK y notas de cambios)",
+          "url": "https://github.com/Glowing-Radiant/Soft-Braille-Keyboard/releases",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Ver el código fuente de Glowing-Radiant",
           "url": "https://github.com/Glowing-Radiant/Soft-Braille-Keyboard",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Ver releases originales de vortex1024",
+          "url": "https://github.com/vortex1024/soft-braille-keyboard/releases",
           "externo": true,
           "rel": [
             "noopener",
