@@ -4,7 +4,7 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 
 **Los JSON de la raíz son datos públicos.** El plugin de uso propio [KathWare Site Core](wordpress/site-core/README.md) se desarrolla aparte en `wordpress/site-core/`, con código público y versionado. Subir un JSON no modifica automáticamente la página pública; instalar o actualizar el plugin es un paso independiente.
 
-**Catálogo de aplicaciones:** versión `2027.01.01`, actualizado el 01/01/2027.
+**Catálogo de aplicaciones:** versión `2027.01.01.2`, actualizado el 01/01/2027.
 
 **Frases:** versión `1.3.4`, actualizada el 29/12/2026. [Historial y fuentes de incorporaciones](version.md#frases-134--29122026).
 

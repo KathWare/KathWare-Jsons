@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2027.01.01",
+  "version": "2027.01.01.2",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -593,22 +593,13 @@
         },
         {
           "tipo": "parrafo",
-          "html": "La copia anterior de KathWare se conserva como referencia; el grupo oficial distribuye las novedades. Los canales históricos de MultiTTS no necesariamente contienen la misma versión."
+          "html": "Consultá el grupo oficial en español para obtener el APK actualizado. Los canales históricos de MultiTTS no necesariamente contienen la misma versión."
         }
       ],
       "enlaces": [
         {
           "texto": "Unirse al grupo de MultiVoice en español",
           "url": "https://t.me/MultiVoiceTTS_ES",
-          "externo": true,
-          "rel": [
-            "noopener",
-            "noreferrer"
-          ]
-        },
-        {
-          "texto": "Descargar la copia anterior de MultiVoice (Dropbox de KathWare)",
-          "url": "https://www.dropbox.com/scl/fi/lxi4eglz2v9sjunkyt3jr/MultiVoice.apk?rlkey=7syquwcb83896vls165x35p3r&dl=1",
           "externo": true,
           "rel": [
             "noopener",

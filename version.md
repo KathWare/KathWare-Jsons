@@ -6,6 +6,10 @@
 
 ---
 
+### Catálogo de aplicaciones 2027.01.01.2 — 01/01/2027
+
+- Retirado el vínculo a la copia desactualizada de MultiVoice; queda el grupo oficial de actualizaciones.
+
 ### Catálogo de aplicaciones 2027.01.01 — 01/01/2027
 
 - Incorporado Phonon para Android, separado de la ficha NVDA, con descargas oficiales y requisitos.
