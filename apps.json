@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.31",
+  "version": "2027.01.01",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -589,17 +589,17 @@
       "contenido": [
         {
           "tipo": "parrafo",
-          "html": "Motor de texto a voz para Android que permite utilizar distintas voces y recursos de síntesis. Antes se conocía como MultiTTS. Esta ficha enlaza la APK compartida por KathWare y el grupo de usuarios en español de MultiVoice."
+          "html": "Motor de texto a voz para Android, sucesor de MultiTTS. Permite combinar distintas voces y recursos de síntesis en un mismo motor compatible con las aplicaciones que utilizan la salida de texto a voz del sistema. Consultá el grupo oficial en español para obtener las actualizaciones."
         },
         {
           "tipo": "parrafo",
-          "html": "Los canales antiguos de MultiTTS continúan enlazados como referencia histórica y para quienes todavía necesiten consultar sus recursos; no necesariamente distribuyen la misma versión que esta APK."
+          "html": "La copia anterior de KathWare se conserva como referencia; el grupo oficial distribuye las novedades. Los canales históricos de MultiTTS no necesariamente contienen la misma versión."
         }
       ],
       "enlaces": [
         {
-          "texto": "Descargar MultiVoice para Android (APK)",
-          "url": "https://www.dropbox.com/scl/fi/lxi4eglz2v9sjunkyt3jr/MultiVoice.apk?rlkey=7syquwcb83896vls165x35p3r&dl=1",
+          "texto": "Unirse al grupo de MultiVoice en español",
+          "url": "https://t.me/MultiVoiceTTS_ES",
           "externo": true,
           "rel": [
             "noopener",
@@ -607,8 +607,8 @@
           ]
         },
         {
-          "texto": "Unirse al grupo de MultiVoice en español",
-          "url": "https://t.me/MultiVoiceTTS_ES",
+          "texto": "Descargar la copia anterior de MultiVoice (Dropbox de KathWare)",
+          "url": "https://www.dropbox.com/scl/fi/lxi4eglz2v9sjunkyt3jr/MultiVoice.apk?rlkey=7syquwcb83896vls165x35p3r&dl=1",
           "externo": true,
           "rel": [
             "noopener",
@@ -700,7 +700,7 @@
         },
         {
           "tipo": "parrafo",
-          "html": "Una de esas continuaciones es la de catilina2, desarrollada por Sergio B. Italy, con ramas modernas y clásicas; también existen otros forks activos. No todos los APK ni todos los repositorios representan la misma variante. La APK de SoftBraille Keyboard que ya comparto en Dropbox es una copia para pruebas y no debe confundirse automáticamente con el último lanzamiento de cualquiera de las ramas. La variante de Glowing-Radiant se ofrece por separado en sus releases originales; todavía estoy probando ambas y no se recomienda intercambiar sus APK sin comprobar la compatibilidad y conservar la configuración."
+          "html": "Existen distintas continuaciones: catilina2, vortex1024 y Glowing-Radiant, entre otras. La copia de Dropbox identificada como 1.5.0 y la variante de Glowing-Radiant identificada como 9.0.0 usan el mismo identificador de aplicación de Android. No son el mismo APK ni se pueden considerar actualizaciones intercambiables: antes de cambiar de variante, comprobá la compatibilidad, la firma y conservá la configuración."
         },
         {
           "tipo": "parrafo",
@@ -713,7 +713,7 @@
       ],
       "enlaces": [
         {
-          "texto": "Descargar la copia para pruebas de SoftBraille Keyboard (Dropbox de KathWare)",
+          "texto": "Descargar SoftBraille Keyboard 1.5.0 (copia anterior para pruebas en Dropbox)",
           "url": "https://www.dropbox.com/scl/fi/uxgjds868hm3e4c6tafyu/Soft-Braille-Keyboard.apk?rlkey=yqhojddsilxr6bwq2ltawj336&dl=1",
           "externo": true,
           "rel": [
@@ -767,7 +767,7 @@
           ]
         },
         {
-          "texto": "Ver releases originales de Glowing-Radiant (APK y notas de cambios)",
+          "texto": "Descargar SoftBraille de Glowing-Radiant (releases originales)",
           "url": "https://github.com/Glowing-Radiant/Soft-Braille-Keyboard/releases",
           "externo": true,
           "rel": [
@@ -3086,6 +3086,10 @@
         {
           "tipo": "parrafo",
           "html": "Disponible para navegador (HTML autónomo), Android (APK) y Windows (EXE/MSI). Podés probarla sin instalar nada, sin cuenta y con datos de ejemplo en la demo web. La versión de iPhone/iPad todavía está en preparación. Los instaladores de Windows pueden mostrar una advertencia si no cuentan con firma Authenticode; consultá las notas y requisitos antes de instalar."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Las versiones de prueba incorporan modos aprendizaje, estándar y desarrollador, guardado de notas Markdown, vistas SQL para seleccionar el contexto de la IA, captura de texto compartido en Android y agenda local mientras la aplicación está abierta. Las funciones experimentales se describen en las notas de cada lanzamiento. La demo y la descarga estable se mantienen separadas de las candidatas."
         }
       ],
       "enlaces": [
@@ -3108,7 +3112,16 @@
           ]
         },
         {
-          "texto": "Descargar WorkSpace para navegador, Android y Windows",
+          "texto": "Descargar la versión estable de WorkSpace",
+          "url": "https://github.com/KathWare/WorkSpace/releases/latest",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Consultar todas las descargas de WorkSpace (incluidas candidatas para pruebas)",
           "url": "https://github.com/KathWare/WorkSpace/releases",
           "externo": true,
           "rel": [
@@ -3130,6 +3143,52 @@
           "url": "/secciones/#novedades",
           "externo": false,
           "rel": []
+        }
+      ],
+      "activa": true
+    },
+    {
+      "id": "phonon-android",
+      "nombre": "Phonon para Android",
+      "categoria": "texto-voz",
+      "orden": 76,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "html": "Motor de texto a voz de André Louis basado en Gradium Phonon. Genera voces neuronales en el dispositivo, sin transmitir el texto para sintetizarlo, y puede utilizarse como motor del sistema con TalkBack y otras apps que usan la salida de texto a voz de Android."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Incluye español, inglés, francés, alemán y portugués y permite descargar idiomas adicionales e importar archivos de voz compatibles. Requiere Android 9 o posterior y un procesador ARM de 64 bits. Para usarlo, instalá el APK del proyecto y seleccioná Phonon en la configuración de texto a voz del teléfono. Es una alternativa a MultiVoice; no es el complemento Phonon para NVDA ni un reemplazo obligatorio de tu motor habitual."
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Descargar Phonon para Android (última versión del desarrollador)",
+          "url": "https://github.com/OnjLouis/phononAndroid/releases/latest",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Consultar el proyecto y su documentación",
+          "url": "https://github.com/OnjLouis/phononAndroid",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Consultar las demás ediciones de Phonon",
+          "url": "https://onj.me/phonon/index.html",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
         }
       ],
       "activa": true

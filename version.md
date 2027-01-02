@@ -1,10 +1,16 @@
 ## 📌 Historial de Versiones  
 
-📅 **Última actualización:** 2026-12-29  
+📅 **Última actualización:** 2027-01-01  
 ✍️ **Autor:** Katherine Vargas [(KathWare)](https://kathware.com.ar)  
 
 
 ---
+
+### Catálogo de aplicaciones 2027.01.01 — 01/01/2027
+
+- Incorporado Phonon para Android, separado de la ficha NVDA, con descargas oficiales y requisitos.
+- Aclaradas las variantes de SoftBraille y el acceso al grupo actualizado de MultiVoice. WorkSpace distingue las descargas estables de las candidatas y describe las funciones recientes.
+- Sin cambios en los demás recursos ni en las fichas no relacionadas.
 
 ### Catálogo de aplicaciones 2026.12.29 — 29/12/2026
 

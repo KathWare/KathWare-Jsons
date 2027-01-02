@@ -4,7 +4,7 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 
 **Los JSON de la raíz son datos públicos.** El plugin de uso propio [KathWare Site Core](wordpress/site-core/README.md) se desarrolla aparte en `wordpress/site-core/`, con código público y versionado. Subir un JSON no modifica automáticamente la página pública; instalar o actualizar el plugin es un paso independiente.
 
-**Catálogo de aplicaciones:** versión `2026.12.29`, actualizado el 29/12/2026.
+**Catálogo de aplicaciones:** versión `2027.01.01`, actualizado el 01/01/2027.
 
 **Frases:** versión `1.3.4`, actualizada el 29/12/2026. [Historial y fuentes de incorporaciones](version.md#frases-134--29122026).
 
@@ -20,7 +20,7 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 | Archivo | Datos | Estructura |
 | --- | --- | --- |
 | [`frases.json`](./frases.json) | 169 frases de KathWare Dice | Arreglo de objetos `{ "texto", "autor" }` |
-| [`apps.json`](./apps.json) | 75 aplicaciones en 11 categorías | `categorias`, `aplicaciones` |
+| [`apps.json`](./apps.json) | 76 aplicaciones en 11 categorías | `categorias`, `aplicaciones` |
 | [`anuncios.json`](./anuncios.json) | 15 fichas de servicios, emprendimientos y recomendaciones | `categorias`, `anuncios` |
 | [`colaboraciones.json`](./colaboraciones.json) | 6 formas de apoyar el sitio | `categorias`, `colaboraciones`, `contacto` |
 | [`version.json`](./version.json) | Versiones independientes de los recursos | `recursos` |
